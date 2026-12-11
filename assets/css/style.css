@@ -1,0 +1,114 @@
+
+
+:root {
+    --omni-navy: #0A1938;
+    --omni-dark: #071228;
+    --omni-blue: #134080;
+    --omni-accent: #0284c7;
+    --omni-cyan: #38bdf8;
+    --omni-light: #f0f7ff;
+}
+
+body, button, input, select, textarea {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.bg-omni-navy { background-color: var(--omni-navy); }
+.bg-omni-dark { background-color: var(--omni-dark); }
+.bg-omni-blue { background-color: var(--omni-blue); }
+.text-omni-cyan { color: var(--omni-cyan); }
+.text-omni-blue { color: var(--omni-blue); }
+.text-omni-accent { color: var(--omni-accent); }
+.bg-omni-cyan { background-color: var(--omni-cyan); }
+
+input, select, textarea, button {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.omni-input {
+    width: 100%;
+    padding-left: 2.75rem;
+    padding-right: 0.875rem;
+    padding-top: 0.8rem;
+    padding-bottom: 0.8rem;
+    border-radius: 0.65rem;
+    border: 1px solid #e2e8f0;
+    background-color: #ffffff;
+    font-size: 16px; 
+    color: #1e293b;
+    outline: none;
+    min-height: 46px;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+@media (min-width: 640px) {
+    .omni-input {
+        font-size: 0.925rem;
+        padding-top: 0.85rem;
+        padding-bottom: 0.85rem;
+    }
+}
+
+.omni-input::placeholder {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.omni-input:focus {
+    border-color: #0A1938;
+    box-shadow: 0 0 0 3px rgba(10, 25, 56, 0.12);
+}
+
+.omni-textarea {
+    width: 100%;
+    padding-left: 2.75rem;
+    padding-right: 0.875rem;
+    padding-top: 0.85rem;
+    padding-bottom: 0.85rem;
+    border-radius: 0.65rem;
+    border: 1px solid #e2e8f0;
+    background-color: #ffffff;
+    font-size: 16px; 
+    color: #1e293b;
+    outline: none;
+    min-height: 130px;
+    resize: vertical;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+@media (min-width: 640px) {
+    .omni-textarea {
+        font-size: 0.925rem;
+        min-height: 140px;
+    }
+}
+
+.omni-textarea::placeholder {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.omni-textarea:focus {
+    border-color: #0A1938;
+    box-shadow: 0 0 0 3px rgba(10, 25, 56, 0.12);
+}
+
+/* Smooth momentum scrolling on mobile devices */
+.overflow-x-auto {
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Hide scrollbar for tabs on mobile while allowing swipe */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+
